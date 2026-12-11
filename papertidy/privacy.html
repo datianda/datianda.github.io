@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PaperTidy Privacy Policy · WANWU LAB</title>
+<style>
+:root{--bg:#fbfbfd;--surface:#fff;--ink:#16161a;--ink-2:#43434c;--muted:#77777f;--line:#e7e7ec;--accent:#6a4bff;
+  --ff:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#0b0b10;--surface:#141419;--ink:#f4f4f7;--ink-2:#c7c7d0;--muted:#8f8f9c;--line:#26262f;--accent:#a48cff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 var(--ff)}
+main{max-width:760px;margin:0 auto;padding:40px 16px 64px}
+h1{font-size:28px;line-height:1.3;margin:0 0 6px}
+h2{font-size:19px;margin:32px 0 8px;padding-top:4px;border-top:1px solid var(--line)}
+p,li{color:var(--ink-2)}
+ul{padding-left:22px;margin:6px 0}
+li{margin:4px 0}
+b{color:var(--ink)}
+.meta{color:var(--muted);font-size:14px;margin:0 0 20px}
+.langs{float:right;display:flex;gap:12px}.lang{font:inherit;font-size:14px;color:var(--accent);background:none;border:0;cursor:pointer;padding:6px 0}
+a{color:var(--accent);overflow-wrap:anywhere}
+footer{margin-top:40px;font-size:13px;color:var(--muted)}
+[data-l]{display:none}
+html[lang="zh-CN"] [data-l="zh"],html[lang="en"] [data-l="en"],html[lang="de"] [data-l="de"]{display:block}
+</style>
+</head>
+<body>
+<main>
+<div class="langs"><button class="lang" type="button" data-to="en">English</button><button class="lang" type="button" data-to="de">Deutsch</button><button class="lang" type="button" data-to="zh">中文</button></div>
+
+<div data-l="en">
+<h1>PaperTidy Privacy Policy</h1>
+<p class="meta">Applies to PaperTidy for Android · Effective December 12, 2026</p>
+<p>PaperTidy is developed by WANWU LAB ("we"). It organizes your own receipts and invoices: it reads e-invoices, photos and PDFs on your phone, sorts them for expense reports and tax, and exports them.</p>
+<p>In short: <b>your receipts never leave your phone unless you share them yourself or turn on backup to a cloud drive you choose. No account is needed. The app contains no advertising, analytics or crash-reporting tools; we don't sell data or track you across apps.</b> Below is exactly what leaves your device, where it goes, and why.</p>
+
+<h2>1. Data that stays on your device</h2>
+<ul>
+<li>Your receipts and invoices (files, photos, PDFs, e-invoice XML) and everything read from them: merchant, date, amounts, VAT, items.</li>
+<li>Text recognition (OCR) of photos runs entirely on your phone. Photos are not uploaded anywhere.</li>
+<li>Your expense reports, trips, projects, templates, notes and settings.</li>
+<li>If you add an email account to collect invoices: the server address, user name and app password. The password is encrypted with the system keystore.</li>
+</ul>
+<p>Except as described below, none of this is sent to us or to anyone else.</p>
+
+<h2>2. Trial and purchase</h2>
+<p>PaperTidy can be tried free for 15 days; after that a one-time purchase is needed to add or edit receipts (you can always view, export and share what you already have). So that the trial doesn't restart when the app is reinstalled, the app sends the following to our server (api.lifeisshortplaymore.com) when it starts or returns to the foreground:</p>
+<ul>
+<li>A random installation ID, and a device ID made by salting and hashing the device's system identifier (Android ID). We never receive the raw Android ID and cannot use it to recognize you in other apps.</li>
+<li>Platform and app version.</li>
+</ul>
+<p>The server records when this device was first used and returns the server time, so the app can work out how many trial days are left. No receipt data is ever sent. This is not used for advertising and is not shared with third parties.</p>
+<p>Purchases are processed by Google Play; payment details never pass through us. The app only asks Google Play whether you have already bought it.</p>
+
+<h2>3. Connections the app makes directly, only when you use the feature</h2>
+<ul>
+<li><b>Your email provider</b> (only if you add an email account): the app connects directly to your mail server over IMAP with the details you entered, to look for invoice emails and download their attachments.</li>
+<li><b>Invoice download links</b> found in those emails: the app downloads the invoice file directly from the seller's website.</li>
+<li><b>Sharing and printing</b>: when you share, export or print, the files go to the app or printer you choose through Android.</li>
+<li><b>Cloud backup</b> (only if you turn it on): the app copies your library (receipt files and the database) to the place you choose, and reads it back when you restore. <b>Google Drive</b>: you sign in with Google and grant the app only the <code>drive.file</code> permission, so it can see and change only the files it created itself (a “PaperTidy Backup” folder), never your other Drive files. <b>WebDAV</b> (e.g. Nextcloud, a NAS): the app connects directly to the server you enter; the password is encrypted on the device with the system keystore. The backup goes straight from your phone to that service, never through our servers, and we never see it. Data obtained from Google Drive is used only to back up and restore your own library; it is not shared, sold or used for advertising, and its use complies with the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. You can turn backup off at any time and remove the app's access in your Google account settings.</li>
+<li><b>Computer access</b> (only while you keep the panel open): the app runs a small web server on your local Wi-Fi network so a computer can download a copy of the library or send one back. It is protected by a one-time access code and stops when you close the panel.</li>
+</ul>
+<p>These connections don't go through our servers. The other party sees your IP address and handles it under its own privacy policy.</p>
+
+<h2>4. Server access logs</h2>
+<p>Our server keeps access logs (IP address, time, requested address) for security and troubleshooting. They are deleted automatically after 14 days.</p>
+
+<h2>5. What we don't do</h2>
+<ul>
+<li>We don't sell or rent your data.</li>
+<li>No ads, no advertising ID, no tracking across apps or websites.</li>
+<li>No third-party analytics or crash-reporting tools in the app.</li>
+<li>The camera is used only when you take a photo of a receipt. We don't access contacts, location or other data unrelated to your receipts.</li>
+</ul>
+
+<h2>6. Retention and deletion</h2>
+<p>Your receipts and settings stay on your phone until you delete them or uninstall the app; uninstalling removes all of them. Make a backup first (Me → Back up the whole library) if you want to keep them.</p>
+<p>The trial record on our server (installation ID, hashed device ID, first-use time) is kept so the trial can't be restarted. <strong>To request deletion:</strong> email <a href="mailto:wanwulab@gmail.com?subject=PaperTidy%20data%20deletion">wanwulab@gmail.com</a> with the subject “PaperTidy data deletion”. We delete the trial record (installation ID, hashed device ID, first-use time) within 30 days; server access logs (section 4) are deleted automatically after 14 days. Deleting it does not affect a purchase you have made.</p>
+
+<h2>7. Security</h2>
+<p>All traffic between the app and our server uses HTTPS. Email passwords are encrypted on the device with the system keystore.</p>
+
+<h2>8. Children</h2>
+<p>PaperTidy is not directed at children under 13, and we do not knowingly collect personal information from children.</p>
+
+<h2>9. Your rights</h2>
+<p>You can ask at any time to see or delete the data we hold about you (in the GDPR sense: access, rectification, erasure, restriction, objection), or ask questions about this policy. Email <a href="mailto:wanwulab@gmail.com">wanwulab@gmail.com</a>; we reply within 30 days. You also have the right to complain to a data protection authority.</p>
+
+<h2>10. Changes</h2>
+<p>When this policy changes we update the effective date above, and we notify you in the app for significant changes.</p>
+
+<h2>11. Contact</h2>
+<p>WANWU LAB · <a href="mailto:wanwulab@gmail.com">wanwulab@gmail.com</a> · <a href="https://www.lifeisshortplaymore.com">lifeisshortplaymore.com</a></p>
+</div>
+
+<div data-l="de">
+<h1>Datenschutzerklärung für PaperTidy</h1>
+<p class="meta">Gilt für PaperTidy für Android · Gültig ab 12. Dezember 2026</p>
+<p>PaperTidy wird von WANWU LAB („wir“) entwickelt. Die App ordnet Ihre eigenen Belege und Rechnungen: Sie liest E-Rechnungen, Fotos und PDFs auf Ihrem Handy, sortiert sie für Spesenabrechnung und Steuer und exportiert sie.</p>
+<p>Kurz gesagt: <b>Ihre Belege verlassen Ihr Handy nur, wenn Sie sie selbst teilen oder die Sicherung in einen Cloud-Speicher Ihrer Wahl einschalten. Kein Konto nötig. Die App enthält keine Werbung, keine Analyse- und keine Absturzberichts-Tools; wir verkaufen keine Daten und verfolgen Sie nicht über Apps hinweg.</b> Im Folgenden steht genau, was Ihr Gerät verlässt, wohin und warum.</p>
+
+<h2>1. Daten, die auf Ihrem Gerät bleiben</h2>
+<ul>
+<li>Ihre Belege und Rechnungen (Dateien, Fotos, PDFs, E-Rechnungs-XML) und alles, was daraus gelesen wird: Händler, Datum, Beträge, MwSt, Positionen.</li>
+<li>Die Texterkennung (OCR) von Fotos läuft vollständig auf Ihrem Handy. Fotos werden nirgendwohin hochgeladen.</li>
+<li>Ihre Abrechnungen, Reisen, Projekte, Vorlagen, Notizen und Einstellungen.</li>
+<li>Wenn Sie ein E-Mail-Konto zum Abholen von Rechnungen hinzufügen: Serveradresse, Benutzername und App-Passwort. Das Passwort wird mit dem System-Schlüsselspeicher (Android Keystore) verschlüsselt.</li>
+</ul>
+<p>Außer wie unten beschrieben wird nichts davon an uns oder andere gesendet.</p>
+
+<h2>2. Testzeitraum und Kauf</h2>
+<p>PaperTidy kann 15 Tage kostenlos getestet werden; danach ist ein einmaliger Kauf nötig, um Belege zu erfassen oder zu bearbeiten (Ansehen, Exportieren und Teilen bleibt immer möglich). Damit der Testzeitraum bei einer Neuinstallation nicht neu beginnt, sendet die App beim Start und beim Zurückkehren in den Vordergrund Folgendes an unseren Server (api.lifeisshortplaymore.com):</p>
+<ul>
+<li>Eine zufällige Installations-ID und eine Geräte-ID, die durch gesalzenes Hashing der System-Kennung (Android ID) entsteht. Die echte Android ID erhalten wir nie; sie lässt sich nicht nutzen, um Sie in anderen Apps zu erkennen.</li>
+<li>Plattform und App-Version.</li>
+</ul>
+<p>Der Server speichert, wann dieses Gerät die App zuerst genutzt hat, und liefert die Serverzeit zurück, damit die App die verbleibenden Testtage berechnen kann. Belegdaten werden nie gesendet. Die Daten werden nicht für Werbung verwendet und nicht an Dritte weitergegeben. Rechtsgrundlage ist unser berechtigtes Interesse an einem fairen Testzeitraum (Art. 6 Abs. 1 lit. f DSGVO).</p>
+<p>Käufe werden über Google Play abgewickelt; Zahlungsdaten gehen nie über uns. Die App fragt bei Google Play nur ab, ob Sie die App bereits gekauft haben.</p>
+
+<h2>3. Direkte Verbindungen der App, nur wenn Sie die Funktion nutzen</h2>
+<ul>
+<li><b>Ihr E-Mail-Anbieter</b> (nur wenn Sie ein E-Mail-Konto hinzufügen): Die App verbindet sich per IMAP direkt mit Ihrem Mailserver, um Rechnungs-E-Mails zu finden und deren Anhänge zu laden.</li>
+<li><b>Rechnungs-Downloadlinks</b> aus diesen E-Mails: Die App lädt die Rechnung direkt von der Website des Verkäufers.</li>
+<li><b>Teilen und Drucken</b>: Beim Teilen, Exportieren oder Drucken gehen die Dateien über Android an die App oder den Drucker, den Sie wählen.</li>
+<li><b>Cloud-Sicherung</b> (nur wenn Sie sie einschalten): Die App kopiert Ihre Bibliothek (Belegdateien und Datenbank) an den Ort, den Sie wählen, und liest sie beim Wiederherstellen zurück. <b>Google Drive</b>: Sie melden sich bei Google an und erteilen der App nur die Berechtigung <code>drive.file</code>; sie sieht und ändert damit nur die Dateien, die sie selbst angelegt hat (einen Ordner „PaperTidy-Sicherung“), nie Ihre anderen Drive-Dateien. <b>WebDAV</b> (z. B. Nextcloud, NAS): Die App verbindet sich direkt mit dem Server, den Sie eingeben; das Passwort wird auf dem Gerät mit dem Systemschlüsselspeicher verschlüsselt. Die Sicherung geht direkt vom Handy zu diesem Dienst, nie über unsere Server, und wir sehen sie nie. Daten aus Google Drive werden nur zum Sichern und Wiederherstellen Ihrer eigenen Bibliothek verwendet, nicht weitergegeben, verkauft oder für Werbung genutzt; ihre Nutzung entspricht der <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a> einschließlich der Anforderungen zur eingeschränkten Nutzung (Limited Use). Sie können die Sicherung jederzeit ausschalten und den Zugriff der App in Ihren Google-Kontoeinstellungen entfernen.</li>
+<li><b>Zugriff vom Computer</b> (nur solange Sie das Fenster offen lassen): Die App startet einen kleinen Webserver in Ihrem lokalen WLAN, damit ein Computer eine Kopie der Bibliothek herunterladen oder zurückschicken kann. Er ist durch einen einmaligen Zugangscode geschützt und endet, wenn Sie das Fenster schließen.</li>
+</ul>
+<p>Diese Verbindungen laufen nicht über unsere Server. Die Gegenseite sieht Ihre IP-Adresse und verarbeitet sie nach ihrer eigenen Datenschutzerklärung.</p>
+
+<h2>4. Server-Zugriffsprotokolle</h2>
+<p>Unser Server speichert Zugriffsprotokolle (IP-Adresse, Zeit, aufgerufene Adresse) für Sicherheit und Fehlersuche. Sie werden nach 14 Tagen automatisch gelöscht.</p>
+
+<h2>5. Was wir nicht tun</h2>
+<ul>
+<li>Wir verkaufen oder vermieten Ihre Daten nicht.</li>
+<li>Keine Werbung, keine Werbe-ID, kein Tracking über Apps oder Websites hinweg.</li>
+<li>Keine Analyse- oder Absturzberichts-Tools von Drittanbietern in der App.</li>
+<li>Die Kamera wird nur genutzt, wenn Sie einen Beleg fotografieren. Kontakte, Standort und andere Daten ohne Bezug zu Ihren Belegen lesen wir nicht.</li>
+</ul>
+
+<h2>6. Speicherdauer und Löschung</h2>
+<p>Ihre Belege und Einstellungen bleiben auf Ihrem Handy, bis Sie sie löschen oder die App deinstallieren; beim Deinstallieren wird alles entfernt. Legen Sie vorher eine Sicherung an (Profil → Gesamte Bibliothek sichern), wenn Sie die Daten behalten möchten.</p>
+<p>Der Testeintrag auf unserem Server (Installations-ID, gehashte Geräte-ID, Zeitpunkt der ersten Nutzung) wird aufbewahrt, damit der Test nicht neu gestartet werden kann. <strong>Löschung beantragen:</strong> E-Mail an <a href="mailto:wanwulab@gmail.com?subject=PaperTidy%20Datenl%C3%B6schung">wanwulab@gmail.com</a> mit dem Betreff „PaperTidy Datenlöschung“. Wir löschen den Testeintrag (Installations-ID, gehashte Geräte-ID, Zeitpunkt der ersten Nutzung) innerhalb von 30 Tagen; Server-Zugriffsprotokolle (Abschnitt 4) werden nach 14 Tagen automatisch gelöscht. Ein getätigter Kauf bleibt davon unberührt.</p>
+
+<h2>7. Sicherheit</h2>
+<p>Die gesamte Kommunikation zwischen App und unserem Server läuft über HTTPS. E-Mail-Passwörter werden auf dem Gerät mit dem Android Keystore verschlüsselt.</p>
+
+<h2>8. Kinder</h2>
+<p>PaperTidy richtet sich nicht an Kinder unter 13 Jahren, und wir erheben wissentlich keine personenbezogenen Daten von Kindern.</p>
+
+<h2>9. Ihre Rechte</h2>
+<p>Sie können jederzeit Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung verlangen oder widersprechen und Fragen zu dieser Erklärung stellen: <a href="mailto:wanwulab@gmail.com">wanwulab@gmail.com</a>; wir antworten innerhalb von 30 Tagen. Sie haben außerdem das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren.</p>
+
+<h2>10. Änderungen</h2>
+<p>Ändert sich diese Erklärung, aktualisieren wir das Datum oben; über wesentliche Änderungen informieren wir in der App.</p>
+
+<h2>11. Kontakt</h2>
+<p>WANWU LAB · <a href="mailto:wanwulab@gmail.com">wanwulab@gmail.com</a> · <a href="https://www.lifeisshortplaymore.com">lifeisshortplaymore.com</a></p>
+</div>
+
+<div data-l="zh">
+<h1>PaperTidy 隐私政策</h1>
+<p class="meta">适用于 PaperTidy 安卓版 · 生效日期 2026 年 12 月 12 日</p>
+<p>PaperTidy 由玩物丧志软件（WANWU LAB，下称「我们」）开发，用来整理<b>你自己的</b>票据和发票：在手机上读电子发票、照片和 PDF，按报销和报税分好类，再导出。</p>
+<p>简单说：<b>除非你自己分享、或打开了备份到你选的网盘，你的票据不会离开手机。不用注册账号；App 里没有广告、统计或崩溃上报工具；我们不卖数据，也不跨 App 追踪你。</b>下面逐项说明哪些数据会离开你的设备、去哪里、为什么。</p>
+
+<h2>1. 只存在你设备上的数据</h2>
+<ul>
+<li>你的票据和发票（文件、照片、PDF、电子发票 XML）以及从中认出的内容：商家、日期、金额、增值税、明细。</li>
+<li>照片的文字识别（OCR）完全在手机上做，照片不上传到任何地方。</li>
+<li>报销单、出差、项目、模板、备注和设置。</li>
+<li>如果你添加了收票邮箱：服务器地址、用户名和授权码。授权码用系统密钥库加密保存。</li>
+</ul>
+<p>除下面说明的以外，这些都不会发给我们或任何人。</p>
+
+<h2>2. 试用和购买</h2>
+<p>PaperTidy 可以免费试用 15 天，之后要一次买断才能收新票和修改（已有的票一直能看、导出和分享）。为了让试用期不因重装而重新开始，App 在启动和回到前台时把下面这些发到我们的服务器（api.lifeisshortplaymore.com）：</p>
+<ul>
+<li>一个随机的安装编号，以及把系统设备编号（Android ID）加盐散列后得到的设备编号。我们拿不到原始的 Android ID，也无法用它在别的 App 里认出你。</li>
+<li>平台和 App 版本。</li>
+</ul>
+<p>服务器记下这台设备第一次使用的时间，并返回服务器时间，App 据此算出还剩几天试用。从不发送任何票据数据；不用于广告，不提供给第三方。</p>
+<p>购买由 Google Play 处理，付款信息不经过我们。App 只向 Google Play 查询你是否已经买过。</p>
+
+<h2>3. App 直接建立的连接（只在你使用相应功能时）</h2>
+<ul>
+<li><b>你的邮箱服务商</b>（只在你添加了邮箱时）：App 用你填的信息通过 IMAP 直接连你的邮件服务器，找发票邮件、下载附件。</li>
+<li><b>邮件里的发票下载链接</b>：App 直接从商家网站下载发票文件。</li>
+<li><b>分享和打印</b>：你分享、导出或打印时，文件通过安卓系统交给你选的 App 或打印机。</li>
+<li><b>网盘备份</b>（只在你打开时）：App 把你的库（票据文件和数据库）复制到你选的地方，恢复时再读回来。<b>Google Drive</b>：你用 Google 账号登录，只授予 App <code>drive.file</code> 权限，它只能看到和修改它自己建的文件（「票匣备份」文件夹），碰不到你 Drive 里的其他文件。<b>WebDAV</b>（如坚果云、Nextcloud、NAS）：App 直接连你填的服务器，密码用系统密钥库加密存在手机上。备份从手机直接到这些服务，不经过我们的服务器，我们看不到。从 Google Drive 取得的数据只用于备份和恢复你自己的库，不提供给他人、不出售、不用于广告，其使用遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 服务用户数据政策</a>（包括「有限使用」要求）。你随时可以关掉备份，并在 Google 账号设置里撤销 App 的访问权限。</li>
+<li><b>电脑访问</b>（只在你开着这个面板时）：App 在你的局域网里开一个小网页服务，让电脑下载一份库或传一份回来。需要一次性访问码，关掉面板就停止。</li>
+</ul>
+<p>这些连接不经过我们的服务器。对方能看到你的 IP 地址，并按其自己的隐私政策处理。</p>
+
+<h2>4. 服务器访问日志</h2>
+<p>我们的服务器为安全和排查问题保留访问日志（IP 地址、时间、请求的地址），14 天后自动删除。</p>
+
+<h2>5. 我们不做的事</h2>
+<ul>
+<li>不出售、不出租你的数据。</li>
+<li>没有广告、不读广告 ID、不跨 App 或网站追踪。</li>
+<li>App 里没有第三方统计或崩溃上报工具。</li>
+<li>只在你拍票时用相机；不读通讯录、位置或其他与票据无关的数据。</li>
+</ul>
+
+<h2>6. 保存期限和删除</h2>
+<p>票据和设置留在你手机上，直到你删除或卸载 App；卸载会全部清除。想保留的话先备份（我的 → 备份整个库）。</p>
+<p>服务器上的试用记录（安装编号、散列后的设备编号、第一次使用时间）会保留，以免试用被反复重置。<strong>申请删除：</strong>发邮件到 <a href="mailto:wanwulab@gmail.com?subject=PaperTidy%20data%20deletion">wanwulab@gmail.com</a>，标题写「PaperTidy 删除数据」。我们会在 30 天内删除这条试用记录（安装编号、散列后的设备编号、第一次使用时间）；服务器访问日志（第 4 节）14 天后自动删除。删除不影响你已完成的购买。</p>
+
+<h2>7. 安全</h2>
+<p>App 和我们服务器之间的通信全部使用 HTTPS；邮箱授权码在设备上用系统密钥库加密。</p>
+
+<h2>8. 儿童</h2>
+<p>PaperTidy 不面向 13 岁以下儿童，我们不会有意收集儿童的个人信息。</p>
+
+<h2>9. 你的权利</h2>
+<p>你可以随时要求查看、更正或删除我们保存的关于你的数据，或就本政策提问：<a href="mailto:wanwulab@gmail.com">wanwulab@gmail.com</a>，我们在 30 天内答复。你也有权向数据保护监管机构投诉。</p>
+
+<h2>10. 变更</h2>
+<p>本政策变更时我们会更新上面的生效日期；重要变更会在 App 里通知。</p>
+
+<h2>11. 联系我们</h2>
+<p>WANWU LAB · <a href="mailto:wanwulab@gmail.com">wanwulab@gmail.com</a> · <a href="https://www.lifeisshortplaymore.com">lifeisshortplaymore.com</a></p>
+</div>
+
+<footer>WANWU LAB · <a href="https://www.lifeisshortplaymore.com">lifeisshortplaymore.com</a></footer>
+</main>
+<script>
+var q = new URLSearchParams(location.search).get('lang') || navigator.language || '';
+var lang = /^zh/i.test(q) ? 'zh' : /^de/i.test(q) ? 'de' : 'en';
+var TITLE = { en: 'PaperTidy Privacy Policy · WANWU LAB', de: 'Datenschutzerklärung für PaperTidy · WANWU LAB', zh: 'PaperTidy 隐私政策 · WANWU LAB' };
+function apply() {
+  document.documentElement.lang = lang === 'zh' ? 'zh-CN' : lang;
+  document.title = TITLE[lang];
+  document.querySelectorAll('.lang').forEach(function (b) { b.style.display = b.dataset.to === lang ? 'none' : ''; });
+}
+apply();
+document.querySelectorAll('.lang').forEach(function (b) { b.onclick = function () { lang = b.dataset.to; apply(); }; });
+</script>
+</body>
+</html>
